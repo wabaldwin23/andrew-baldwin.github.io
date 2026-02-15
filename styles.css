@@ -1,0 +1,35 @@
+
+:root{
+  --bg: #ffffff; --fg:#1a1a1a; --muted:#5a5a5a; --link:#0b67c2; --border:#e5e5e5; --accent:#0b67c2;
+}
+[data-theme="dark"]{ --bg:#0e1116; --fg:#f3f4f6; --muted:#c1c7d0; --link:#8ab4f8; --border:#2a2f3a; --accent:#8ab4f8; }
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font: 17px/1.6 system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif; color:var(--fg); background:var(--bg)}
+.container{max-width: 980px; margin: 0 auto; padding: 0 1rem}
+.site-header{border-bottom:1px solid var(--border); background:linear-gradient(180deg, rgba(11,103,194,0.05), transparent)}
+.header-inner{display:flex; align-items:center; justify-content:space-between; padding:1.2rem 0}
+.site-title{font-size: clamp(1.4rem, 2vw + 1rem, 2.2rem); margin:0}
+.site-subtitle{margin:.2rem 0 0; color:var(--muted)}
+.site-nav{position:sticky; top:0; z-index:9; background:var(--bg); border-bottom:1px solid var(--border)}
+.nav-list{display:flex; gap:.5rem; list-style:none; margin:0; padding:.4rem 0; overflow:auto}
+.nav-list a{display:block; padding:.5rem .9rem; text-decoration:none; color:var(--fg); border-radius:.4rem}
+.nav-list a:hover, .nav-list a:focus{background:var(--border)}
+main section{padding:2rem 0}
+main h2{margin-top:0; padding-top:1rem; border-top:3px solid var(--border)}
+.pub-search{display:grid; gap:.3rem; margin:.6rem 0 1rem}
+.pub-search input{padding:.6rem .7rem; border:1px solid var(--border); border-radius:.4rem; background:transparent; color:var(--fg)}
+.pub-list{padding-left:1rem}
+.pub{margin:.6rem 0}
+.pub-title{font-weight:600}
+.pub-links a{margin-left:.4rem}
+.button{background:var(--accent); color:#fff; border:0; padding:.5rem .8rem; border-radius:.4rem; cursor:pointer}
+.button:hover{filter:brightness(.95)}
+.note{color:var(--muted); margin-left:.4rem}
+.video-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1rem}
+.video-grid iframe{width:100%; aspect-ratio:16/9; border:0; border-radius:.5rem}
+.site-footer{border-top:1px solid var(--border); padding:1rem 0; color:var(--muted)}
+.source-note{color:var(--muted); font-size:.9rem}
+@media (prefers-color-scheme: dark){
+  :root{ color-scheme: light dark; }
+}

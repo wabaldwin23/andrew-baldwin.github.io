@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Andrew W. A. Baldwin — Research Updates</title>
+    <link>https://example.com/</link>
+    <description>Books, articles, and selected media.</description>
+    <language>en-gb</language>
+    <item>
+      <title>The Other of Climate Change (book)</title>
+      <link>https://orcid.org/0000-0001-9960-7344</link>
+      <pubDate>Thu, 15 Sep 2022 00:00:00 +0000</pubDate>
+      <description>Monograph with Rowman &amp; Littlefield.</description>
+    </item>
+    <item>
+      <title>From climate migration to Anthropocene mobilities (article)</title>
+      <link>https://www.tandfonline.com/doi/pdf/10.1080/17450101.2019.1620510</link>
+      <pubDate>Sat, 04 May 2019 00:00:00 +0000</pubDate>
+      <description>Mobilities 14(3): 289–297.</description>
+    </item>
+    <item>
+      <title>Calculating ‘climate migrants’ (article)</title>
+      <link>https://durham-repository.worktribe.com/person/211700/andrew-baldwin/outputs?page=1&Type=Journal+Article</link>
+      <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
+      <description>Security Dialogue.</description>
+    </item>
+  </channel>
+</rss>
